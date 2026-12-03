@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Information | 7COM2008</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; color: #203047; background: #f4f6f8; line-height: 1.6; }
+    header { background: #173858; color: white; padding: 36px 24px; }
+    header div, main, footer { max-width: 960px; margin: auto; }
+    h1 { margin: 6px 0; font-size: clamp(28px, 5vw, 42px); line-height: 1.2; }
+    header p { margin: 10px 0 0; }
+    nav { padding-top: 20px; display: flex; flex-wrap: wrap; gap: 20px; }
+    nav a { color: white; }
+    main { padding: 24px; }
+    section { background: white; border: 1px solid #dce2e8; border-radius: 6px; padding: 24px; margin-bottom: 20px; }
+    h2 { margin-top: 0; color: #173858; }
+    h3 { margin-bottom: 4px; }
+    a { color: #125683; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #e7b64e; outline-offset: 4px; }
+    .note { border-left: 4px solid #c9932b; padding-left: 14px; }
+    footer { padding: 0 24px 24px; color: #516071; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <p>7COM2008 · Task 3</p>
+      <h1>Campus Information</h1>
+      <p>A simple guide to teaching spaces and student facilities.</p>
+      <nav aria-label="Page sections">
+        <a href="#buildings">Buildings</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#about">About this website</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section aria-labelledby="welcome">
+      <h2 id="welcome">Welcome</h2>
+      <p>Use this page to explore an example university campus with two teaching buildings and a server room.</p>
+      <p class="note">This is a coursework demonstration website. It is not an official university information service.</p>
+    </section>
+    <section id="buildings">
+      <h2>Campus buildings</h2>
+      <h3>Teaching Building One</h3>
+      <p>Lecture Rooms A, B, C and D provide spaces for lectures and practical learning.</p>
+      <h3>Teaching Building Two</h3>
+      <p>Lecture Rooms E and F provide additional teaching spaces.</p>
+      <h3>Server room</h3>
+      <p>The example campus network includes two servers supporting its network demonstration.</p>
+    </section>
+    <section id="facilities">
+      <h2>Student facilities</h2>
+      <ul>
+        <li>Library and quiet study areas for independent learning.</li>
+        <li>Computer laboratories for practical coursework.</li>
+        <li>IT support for account and connectivity questions.</li>
+        <li>Shared study spaces for group projects.</li>
+      </ul>
+      <p>These facilities are illustrative; no opening hours or service availability are claimed.</p>
+    </section>
+    <section id="about">
+      <h2>About this website</h2>
+      <p>This static HTML page is part of the Wireless Mobile and Cloud Networking assessment.</p>
+      <p>Its content can be viewed in a web browser or retrieved from a Mininet host using a terminal. All content and styling are contained in this file, with no external dependencies.</p>
+      <p><strong>Student ID:</strong> 25119052</p>
+      <p><strong>Page identifier:</strong> CAMPUS-TASK3-25119052</p>
+    </section>
+  </main>
+  <footer>Campus Information · Networking coursework demonstration</footer>
+</body>
+</html>
